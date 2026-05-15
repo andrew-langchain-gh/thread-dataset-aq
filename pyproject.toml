@@ -1,0 +1,11 @@
+[project]
+name = "thread-dataset-aq"
+version = "0.1.0"
+description = "Demo: LangSmith CLI + SDK for threads, annotation queues, datasets, and conversation experiments"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langsmith>=0.8.4",
+    "openai>=1.50",
+    "python-dotenv>=1.0",
+]
